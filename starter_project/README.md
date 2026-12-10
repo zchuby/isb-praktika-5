@@ -13,3 +13,24 @@ java -cp out ru.edu.pr02.SelfCheck
 ```
 
 Для практической работы 11 дополнительно предусмотрена структура Maven и JUnit.
+
+## Что сделано
+
+- Закрыты все TODO в TimesheetAnalyzer, SelfCheck проходит.
+- Вариант 4: норма часов в день больше на 25% (8 → 10 часов), константа DAY_NORM.
+- Добавлен класс OwnChecks: открытый набор sample.csv и свои граничные проверки.
+- Обновлённые диаграммы лежат рядом с папкой проекта: activity.png и class.png.
+
+Свои проверки
+
+```bash
+java -cp out ru.edu.pr02.OwnChecks
+```
+
+Расчёт по своему табелю
+
+```bash
+java -cp out ru.edu.pr02.TimesheetAnalyzer
+```
+
+Про решения в коде написано в DECISIONS.md, вывод проверок — в CHECKS.md.

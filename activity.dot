@@ -7,10 +7,10 @@ end [label="Завершение", shape=oval, fillcolor="#FCE4D6", color="#C659
 n1 [label="Получить строку часов" ,shape=parallelogram,fillcolor="#E4DFEC",color="#7030A0"];
 n2 [label="Разделить строку на элементы" ];
 n3 [label="Ровно пять значений" ,shape=diamond,fillcolor="#FFF2CC",color="#BF9000"];
-n4 [label="TODO A1 Преобразовать и проверить каждый элемент" ,fillcolor="#F4CCCC",color="#C00000",style="rounded,dashed,filled"];
+n4 [label="A1. В цикле для каждого элемента i = 1..5:\nперевести элемент в int и проверить 0 <= значение <= 16;\nпри ошибке запомнить позицию i" ];
 n5 [label="Все элементы корректны" ,shape=diamond,fillcolor="#FFF2CC",color="#BF9000"];
 n6 [label="Вычислить сумму, среднее и переработку" ];
-n7 [label="TODO A2 Сформировать итоговый отчёт" ,fillcolor="#F4CCCC",color="#C00000",style="rounded,dashed,filled"];
+n7 [label="A2. Собрать отчёт из четырёх значений:\nсумма = total(), среднее = average(),\nдни с переработкой = overtimeDays() (часы > 10),\nнедельная переработка = max(0, сумма - 40)" ];
 n8 [label="Сформировать сообщение об ошибке" ];
 start -> n1;
 n1 -> n2;

@@ -1,0 +1,10 @@
+digraph C {
+graph [rankdir=TB, bgcolor="white", pad=0.2, nodesep=0.45, ranksep=0.45];
+node [shape=record, style="filled", fontname="Times New Roman", fontsize=10, color="#2F5597", fillcolor="#F7FBFF"];
+edge [fontname="Times New Roman", fontsize=9, color="#555555"];
+a [label="{TimesheetAnalyzer\nвсе члены статические|+ DAYS int = 5\l+ MIN_HOURS int = 0\l+ MAX_HOURS int = 16\l+ DAY_NORM int = 10\l+ WEEK_NORM int = 40\l|+ parseHours(String) int[]\l+ total(int[]) int\l+ average(int[]) double\l+ overtimeDays(int[]) int\l+ weeklyOvertime(int[]) int\l+ report(String) String\l+ main(String[])\l- parseOne(String,int) int\l}", fillcolor="#F7FBFF", color="#2F5597"];
+s [label="{SelfCheck||+ main(String[])\l}", fillcolor="#F7FBFF", color="#2F5597"];
+o [label="{OwnChecks||+ main(String[])\l- run(String,String[][]) int\l}", fillcolor="#F7FBFF", color="#2F5597"];
+s -> a [label="проверяет",style=dashed,arrowhead=open];
+o -> a [label="проверяет",style=dashed,arrowhead=open];
+}
